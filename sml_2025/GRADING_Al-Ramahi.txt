@@ -1,0 +1,50 @@
+# ----------------Take-home Final----------------
+#
+# General:
+# - single working program + input data files: 5 out of 10 points
+# (data was not saved, which is a problem when we want to replicate the prgrams output)
+#
+# Choice of a good stock:
+# - found a suitable stock: 5 out of 5 points
+# - enough data: 5 out of 5 points
+# - handling csv (or similar) files: 5 out of 5 points
+#
+# (a) Time Series:
+# - normally distributed? (QQ plot): 5 out of 5 points
+# - independently distributed? (autocorrelation plot): 5 out of 5 points
+# - volatility estimates, for different maturities: 5 out of 10 points
+# (Volatility window should roughly match the maturity of the option)
+#
+# (b) Risk-free interest rate:
+# - right rate from ECB or US treasury (or other suitable source): 5 out of 5 points
+# - rate fitting to the maturities/interpolation (if necessary): 5 out of 5 point
+#
+# (c) Option pricing:
+# - working pricing algorithm: 10 out of 10 points
+# - evaluated different maturities and strike prices: 10 out of 10 points
+# - good comparison to data (e.g., plots) and discussion: 12 out of 15 points
+# (There are quite large deviations for the medium and long maturity. This is probably because of the volatility used. This is not explained so well.)
+#
+# (d) Option Pricing Methods:
+# - list of methods: 5 out of 5 points
+# - list of advantages/disadvantages: 5 out of 5 points
+# Note: At least the following methods and advantages/disadvantages were discussed in class:
+# -- Binomial tree (very versatile)
+# -- Black-Scholes formula (very efficient, but must be modified for options other than European calls)
+# -- Monte-Carlo method (usually very efficient)
+# -- Black-Scholes equation (works for different payoffs)
+#
+# Total points: 87 out of 100 points
+# -------------------------------------------
+#
+# Rest of the grades:
+#
+# Homework: 99%
+# Homework presentation: 100%
+# Quizzes: 80%
+# Final (in-person): 100%
+# Final (take-home): 87%
+#
+# TOTAL GRADE: 94%
+# -------------------------------------------
+# A small note: This was the first time I have openly allowed for the use of AI in the final project. One conclusion from looking at all the submissions is that they were much more sophisticated, but also much more complicated and error-prone than in previous years (several programs for example did not run properly, I assume because they used so many libraries). I suppose this is one downside of the use of AI: Code often becomes more complicated and less readable and a bit less focused on the specific task at hand. Sometimes a more simple solution is better.

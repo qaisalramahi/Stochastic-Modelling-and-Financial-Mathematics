@@ -1,0 +1,14 @@
+19/20
+
+P1: 2/3
+IRR calculated is nominal- i.e calculated IRR/2 is the effective IRR for semi annual periods. Compound this for actual value
+
+P2: 3/3
+
+P3: 3/3
+
+P4: 4/4
+
+P5: 4/4
+
+P6: 3/3
